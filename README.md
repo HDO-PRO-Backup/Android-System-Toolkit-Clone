@@ -1,3 +1,7 @@
+> **Mirror backup of [HDO-PRO/Android-System-Toolkit](https://github.com/HDO-PRO/Android-System-Toolkit)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 > **HDO PRO has officially shut down.** Development has ended and this repository is no longer maintained or monitored. Content remains published for archival purposes only. Thank you to everyone who supported the project.
 
 ---
